@@ -40,3 +40,7 @@ That experience shapes my view of AI agents: the hard part is not making an agen
 An AI agent is not production-ready because it completed one task once.
 
 It gets close when it runs inside a harness, works with other agents, produces reviewable evidence, respects human gates, and keeps improving through a repeatable loop.
+
+## Contact
+
+Open a GitHub issue for project-related discussions, or reach me at [wangyeliang820806@gmail.com](mailto:wangyeliang820806@gmail.com).
