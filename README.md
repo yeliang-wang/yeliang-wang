@@ -1,29 +1,42 @@
 # yeliang-wang
 
-I build production-grade AI agent workflows, AgentOps tooling, and self-evolving product systems.
+I work on harnesses, multi-agent workflows, and Loop Engineering for production-grade AI agent systems.
 
-My current focus is turning AI coding from one-off prompt execution into repeatable operating loops: goal-driven agents, real E2E validation, evidence collection, release governance, and human review gates.
+I am interested in turning AI coding from isolated prompt execution into an accountable software production process: agents with roles, boundaries, evidence, review gates, and release decisions.
 
-## Current Work
+## Current Focus: Harness, Multi-Agent, Loop Engineering
 
-- [Octopus AgentOps](https://github.com/yeliang-wang/agent-octopus-toolkit) - Reusable Claude Code and Codex subagent workflows with loop-ready contracts, generated distributions, validation, install tooling, and a portable diagnostics sandbox.
-- [EvoPilot](https://github.com/yeliang-wang/EvoPilot) - Experiments around production lifecycle governance, release evidence, and long-running agent validation.
-- [touge-writing-reboot-skill](https://github.com/yeliang-wang/touge-writing-reboot-skill) - A reusable writing and reboot skill distilled from public technical-writing patterns.
-- [hermes-agent](https://github.com/yeliang-wang/hermes-agent) - Agent engineering experiments around workflow execution and productized automation.
+- Building AI-agent harnesses for task execution, context control, tool use, validation, evidence capture, and handoffs.
+- Designing multi-agent workflows for planning, implementation, review, testing, documentation, release, and troubleshooting.
+- Practicing Loop Engineering: goals, execution, verification, feedback, repair, and continuous improvement.
+- Using real evidence from APIs, UI flows, CI, logs, screenshots, runtime data, and deliverables instead of mock-only proof.
+- Keeping automation human-governed at the points that matter: source changes, SCM, CI, release, rollback, and risk decisions.
 
-## Engineering Direction
+## Product Interests
 
-I care about agent systems that can prove what they did.
+I care about products that make AI agents operate like accountable engineering systems:
 
-That means:
+- agent harness platforms that provide stable runtime boundaries
+- multi-agent operating systems for real software work
+- evidence-first validation and release-governance tools
+- developer control planes for AI coding, review, delivery, and self-evolution
+- workflows that move from demo / alpha / beta / RC toward GA with explicit GO / NO-GO decisions
 
-- goal-driven loops instead of isolated prompts
-- MCP and UI-level E2E validation instead of API-only demos
-- production lifecycle governance with explicit GO / NO-GO decisions
-- evidence bundles, logs, screenshots, and reproducible checks
-- safe SCM / CI / release handoffs
-- self-evolution proposals that stay behind human review gates
+## From Enterprise Delivery to Agent Engineering
+
+My background is in enterprise software delivery, customer-facing technical communication, database and HTAP scenarios, POC evaluation, migration planning, product documentation, and release governance.
+
+That experience shapes my view of AI agents: the hard part is not making an agent do something once, but making it work reliably inside real engineering constraints.
+
+## Building
+
+- [EvoPilot](https://github.com/yeliang-wang/evopilot) - an AI-agent product evolution and release-governance control plane.
+- [ProofOps](https://github.com/yeliang-wang/ProofOps) - evidence-first maturity and release governance for AI-agent products.
+- [Octopus AgentOps](https://github.com/yeliang-wang/octopus-agentops) - reusable Claude Code and Codex workflows, agent plugins, and validation gates.
+- [EvoPilot Dashboard](https://github.com/yeliang-wang/evopilot-dashboard) - an operational dashboard for EvoPilot workflows and release governance.
 
 ## Principle
 
-If an agent cannot produce evidence, respect safety gates, and improve through a repeatable loop, it is not production-ready.
+An AI agent is not production-ready because it completed one task once.
+
+It gets close when it runs inside a harness, works with other agents, produces reviewable evidence, respects human gates, and keeps improving through a repeatable loop.
